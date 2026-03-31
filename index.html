@@ -3,63 +3,129 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>M.A.C Consulting | Private Chef</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
 
 <style>
 body {
     margin: 0;
-    font-family: "Georgia", serif;
+    font-family: 'Playfair Display', serif;
     background: #fff;
     color: #111;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
 }
 
-.container {
-    max-width: 800px;
-    margin: auto;
-    padding: 80px 20px;
-}
-
 .logo {
-    font-size: 40px;
-    letter-spacing: 6px;
+    font-size: 48px;
+    letter-spacing: 10px;
 }
 
 .line {
     width: 120px;
     height: 1px;
     background: #000;
-    margin: 20px auto;
+    margin: 25px auto;
 }
 
 .sub {
-    letter-spacing: 4px;
+    letter-spacing: 6px;
     font-size: 14px;
-    margin-bottom: 40px;
+}
+
+.section {
+    padding: 100px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+
+p {
+    max-width: 600px;
+    margin: 20px auto;
+    line-height: 1.6;
 }
 
 .info {
-    margin: 10px 0;
-    font-size: 14px;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin: 6px 0;
 }
 
+.button {
+    margin-top: 30px;
+    padding: 14px 40px;
+    border: 1px solid #000;
+    text-decoration: none;
+    color: #000;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* smooth fade-in */
+.fade {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.fade:nth-child(1) { animation-delay: 0.2s; }
+.fade:nth-child(2) { animation-delay: 0.4s; }
+.fade:nth-child(3) { animation-delay: 0.6s; }
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<div class="hero">
+    <div>
+        <div class="logo fade">M.A.C CONSULTING</div>
+        <div class="line fade"></div>
+        <div class="sub fade">PRIVATE CHEF</div>
+    </div>
+</div>
 
-    <div class="logo">M.A.C CONSULTING</div>
-    <div class="line"></div>
-    <div class="sub">PRIVATE CHEF</div>
+<div class="section">
+    <h2>PRIVATE DINING EXPERIENCE</h2>
+    <p>
+        Exclusive private chef services delivering refined Mediterranean,
+        seafood, and fine dining cuisine tailored to your experience.
+    </p>
 
-    <div class="info">VIJZELSTRAAT 89-1, 1017 HG AMSTERDAM</div>
+    <a href="mailto:chefarkoulis@gmail.com" class="button">BOOK EXPERIENCE</a>
+</div>
+
+<div class="section">
+    <div class="info">VIJZELSTRAAT 89-1, 1017 HG AMSTERDAM, NL</div>
     <div class="info">KvK: 95650091</div>
     <div class="info">+31 659 346 811</div>
     <div class="info">CHEFARKOULIS@GMAIL.COM</div>
     <div class="info">BTW: NL00310966B87</div>
-
 </div>
 
 </body>
